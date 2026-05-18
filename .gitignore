@@ -1,0 +1,20 @@
+# Dependências instaladas
+node_modules/
+
+# Variáveis de ambiente (contém credenciais — NUNCA subir para o git)
+.env
+
+# Arquivo de credenciais do Google Service Account
+credentials.json
+*.json.key
+# Cobre arquivos de credenciais com nomes gerados pelo Google Cloud Console
+*-[0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f].json
+partilhar-cr-*.json
+
+# Logs
+*.log
+npm-debug.log*
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
